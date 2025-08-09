@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS bilan sahifa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100">
+    <!-- Header section -->
+    <header class="bg-white shadow-sm">
+      <div
+        class="bg-orange-500 text-white text-sm px-4 py-1 flex justify-between items-center"
+      >
+        <p class="text-xs">
+          Afterpay, Laybuy & Genoapay | Free Delivery New Zealand + Australia*
+        </p>
+        <div class="flex items-center gap-4 text-xs">
+          <a href="#" class="hover:underline">Sign In / Register</a>
+          <div class="flex items-center gap-1">
+            <span class="fi fi-us"></span>
+            <span>USD</span>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between"
+      >
+        <div>
+          <img src="./img/logo.svg" alt="Logo" class="h-6 sm:h-8" />
+        </div>
+
+        <nav class="hidden lg:flex items-center space-x-10 text-sm font-bold">
+          <a
+            href="#"
+            class="text-gray-900 hover:text-orange-500 relative group transition-all duration-300"
+          >
+            HOME
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-orange-500 relative group transition-all duration-300"
+          >
+            SHOP
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-orange-500 relative group transition-all duration-300"
+          >
+            FAQ'S
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-orange-500 relative group transition-all duration-300"
+          >
+            STOCKISTS
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-orange-500 relative group transition-all duration-300"
+          >
+            WHOLESALE
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+          <a
+            href="#"
+            class="text-gray-900 hover:text-orange-500 relative group transition-all duration-300"
+          >
+            CONTACT
+            <span
+              class="absolute left-0 -bottom-1 w-0 h-[2px] bg-orange-500 group-hover:w-full transition-all duration-300"
+            ></span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <button class="lg:hidden">
+            <svg
+              class="w-6 h-6 text-gray-700"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
+          <img src="./img/loupe.svg" alt="Search" class="w-5 h-5" />
+          <img src="./img/Groupsumka.svg" alt="Cart" class="w-5 h-5" />
+        </div>
+      </div>
+    </header>
+    <main>
+      <!-- Hero section-->
+      <div class="bg-[#F5E9DE] py-[100px] px-4 md:px-[60px]">
+        <div
+          class="max-w-7xl mx-auto flex flex-col-reverse md:flex-row justify-between items-center gap-[100px] md:gap-[140px]"
+        >
+          <div class="md:w-1/2 flex justify-center md:justify-start">
+            <img
+              src="./img/iron.png"
+              alt="rasm"
+              class="w-[370px] md:w-[420px]"
+            />
+          </div>
+          <div class="md:w-1/2 text-center md:text-left">
+            <p class="text-[#F97316] font-semibold text-lg">Good4Me</p>
+            <h1 class="text-[32px] md:text-[40px] font-bold text-black mt-2">
+              Apple Cider Vinegar
+            </h1>
+            <p
+              class="text-gray-700 mt-[20px] leading-relaxed max-w-[354px] mx-auto md:mx-0"
+            >
+              Good4Me Apple Cider Vinegar gummies are the newest addition to
+              your<br />
+              morning health and wellbeing regime.
+            </p>
+            <button
+              class="w-[140px] h-[50px] bg-orange-500 text-white mt-[50px] hover:bg-orange-600 transition"
+            >
+              SHOP NOW
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!--Card section-->
+      <section class="bg-white py-16 px-4 md:px-16">
+        <div class="text-center max-w-3xl mx-auto">
+          <h2 class="text-3xl md:text-4xl font-bold text-black">
+            GOOD4ME DEAL
+          </h2>
+          <div class="w-16 h-1 bg-orange-500 mx-auto my-4 rounded"></div>
+          <p class="text-gray-700 text-base md:text-lg leading-relaxed">
+            Pick your beauty products today. 50% OFF on the most popular
+            GOOD4ME.<br class="hidden md:block" />
+            Order all classy products today!
+          </p>
+        </div>
+
+        <div
+          class="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 max-w-7xl mx-auto"
+        >
+          <div class="bg-white rounded-md p-6 shadow-sm text-center">
+            <img
+              src="./img/multi.png"
+              alt="Multi Vitamin"
+              class="mx-auto mb-6 w-full max-w-xs"
+            />
+            <p class="text-sm font-semibold text-black">
+              MULTI-VITAMIN: EVERYDAY WELLNESS
+            </p>
+          </div>
+
+          <div class="bg-[#FCEFE5] rounded-md p-6 shadow-sm text-center">
+            <img
+              src="./img/full.png"
+              alt="Full Range Value Pack"
+              class="mx-auto mb-6 w-full max-w-xs"
+            />
+            <p class="text-sm font-semibold text-black">
+              FULL RANGE VALUE PACK (SAVE 33%)
+            </p>
+          </div>
+
+          <div class="bg-white rounded-md p-6 shadow-sm text-center">
+            <img
+              src="./img/vitamin.png"
+              alt="Vitamin C"
+              class="mx-auto mb-6 w-full max-w-xs"
+            />
+            <p class="text-sm font-semibold text-black">
+              VITAMIN C: IMMUNITY SUPPORT
+            </p>
+          </div>
+
+          <div class="bg-[#FCEFE5] rounded-md p-6 shadow-sm text-center">
+            <img
+              src="./img/iron.png"
+              alt="Iron Boost"
+              class="mx-auto mb-6 w-full max-w-xs"
+            />
+            <p class="text-sm font-semibold text-black">IRON: ENERGY SUPPORT</p>
+          </div>
+        </div>
+      </section>
+
+      <!--Servic section-->
+      <div
+        class="bg-white py-16 px-4 md:px-16 mt-12 max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-16"
+      >
+        <div class="text-center">
+          <img
+            src="./img/sama.svg"
+            alt="Worldwide Shipping"
+            class="mx-auto mb-4"
+          />
+          <h2 class="text-[20px] font-bold">WORLDWIDE SHIPPING</h2>
+          <p class="text-[14px] mt-3">
+            Lorem ipsum dolor sit amet, consectetuer <br />
+            adipiscing elit. Aenean
+          </p>
+        </div>
+
+        <div class="text-center">
+          <img src="./img/&.svg" alt="30 Days Guarantee" class="mx-auto mb-4" />
+          <h2 class="text-[20px] font-bold">30 DAYS GUARANTEE</h2>
+          <p class="text-[14px] mt-3">
+            Lorem ipsum dolor sit amet, consectetuer <br />
+            adipiscing elit. Aenean
+          </p>
+        </div>
+
+        <div class="text-center">
+          <img src="./img/$.svg" alt="Secured Payments" class="mx-auto mb-4" />
+          <h2 class="text-[20px] font-bold">SECURED PAYMENTS</h2>
+          <p class="text-[14px] mt-3">
+            Lorem ipsum dolor sit amet, consectetuer <br />
+            adipiscing elit. Aenean
+          </p>
+        </div>
+      </div>
+
+      <!--Parvarish section-->
+      <section class="max-w-7xl mx-auto px-6 py-12">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+          <div class="md:col-span-1 space-y-4">
+            <h1 class="font-bold text-[50px] md:text-4xl leading-tight">
+              TAKE CONTROL OF <br />
+              YOUR HEALTH
+            </h1>
+            <p class="text-[16px]">
+              The Good4Me range has been formulated based on scientific &amp;
+              traditional evidence.
+            </p>
+            <p class="text-[16px]">
+              Our vitamins are here and ready to boost your mood, immunity and
+              overall well-being!
+            </p>
+            <p class="text-[16px] font-bold">
+              Made in New Zealand from local and imported ingredients.
+            </p>
+            <button
+              class="mt-4 px-5 py-2 text-sm border border-[#F6623E] rounded hover:bg-[#F6623E] hover:text-white transition"
+            >
+              BROWSE OUR RANGE
+            </button>
+          </div>
+
+          <div>
+            <div class="w-full h-[280px] rounded-lg overflow-hidden shadow-lg">
+              <img
+                src="./img/grl1.png"
+                alt="Vitamin 1"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div
+              class="w-full h-[280px] mt-4 rounded-lg overflow-hidden shadow-lg"
+            >
+              <img
+                src="./img/grl2.png"
+                alt="Vitamin 2"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+
+          <div>
+            <div class="w-full h-[600px] rounded-lg overflow-hidden shadow-lg">
+              <img
+                src="./img/grl3.png"
+                alt="Vitamin 3"
+                class="w-full h-full object-cover"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--Product section-->
+
+      <section class="bg-white py-16 px-4 md:px-16">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-black">
+            OUR PRODUCTS ARE
+          </h2>
+        </div>
+
+        <div
+          class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10"
+        >
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/card1.png"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <p class="text-xs uppercase font-semibold mb-1">
+              MULTI-VITAMIN (3 MONTH SUPPLY)
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$39.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/card22.svg"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <p class="text-xs uppercase font-semibold mb-1">
+              VITAMIN C: IMMUNITY SUPPORT
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$39.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/multi.png"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <p class="text-xs uppercase font-semibold mb-1">
+              MULTI-VITAMIN (3 MONTH SUPPLY)
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$39.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/card4.png"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <p class="text-xs uppercase font-semibold mb-1">
+              APPLE CIDER VINEGAR (3 MONTH SUPPLY)
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$94.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto mt-12 text-center">
+          <button
+            class="border border-red-500 text-red-500 px-6 py-2 rounded hover:bg-red-500 hover:text-white transition-colors duration-300"
+          >
+            VIEW ALL PRODUCTS
+          </button>
+        </div>
+      </section>
+
+      <!-- Result section -->
+      <div class="bg-[#fff4ef] py-16 px-6">
+        <div
+          class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12"
+        >
+          <div class="md:w-1/2">
+            <p
+              class="text-sm uppercase tracking-widest text-gray-700 font-bold"
+            >
+              Real Reviews
+            </p>
+            <h2
+              class="text-2xl md:text-3xl font-semibold text-[#ff6b35] mt-[46px] mb-4"
+            >
+              Real Results
+            </h2>
+
+            <div class="flex items-center mb-4 text-yellow-400 text-xl">
+              <span>★★★★☆</span>
+            </div>
+
+            <p
+              class="text-gray-800 text-base md:text-lg leading-relaxed font-bold mt-[24px]"
+            >
+              “We have perfected our formulas over time, <br />
+              based on your feedback. Check out hundreds of <br />
+              reviews on our website. We can’t wait until you <br />
+              are a part of our Good4Me Family.”
+            </p>
+
+            <p class="mt-[20px] text-sm text-[#ff6b35] font-medium italic">
+              – Chloe H.
+            </p>
+          </div>
+
+          <div class="md:w-1/2 bg-white rounded-lg shadow-md p-6 text-center">
+            <div class="flex justify-center gap-4 flex-wrap mb-4">
+              <img src="./img/Mask Group.png" alt="rasm" class="w-100 h-50" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--Shop section-->
+
+      <section class="bg-white py-16 px-4 md:px-16">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-black">SHOP ALL</h2>
+        </div>
+
+        <div
+          class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10"
+        >
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <img
+              src="./img/car1.svg"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <p class="text-xs uppercase font-bold mb-1">
+              **PRE-ORDER** HAIR, SKIN & NAILS (5 <br />
+              MONTH SUPPLY)
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$39.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/car2.svg"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <p class="text-xs uppercase font-bold mb-1">
+              DETOX + BLOAT SUPPORT VALUE PACK
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$39.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/car3.png"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <p class="text-xs uppercase font-bold mb-1">
+              PROBIOTICS: GUT HEALTH + BLOAT SUPPORT
+            </p>
+            <p class="text-sm text-red-500 font-bold mb-1">$39.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+
+          <div
+            class="relative bg-white rounded-md shadow-sm p-6 text-center max-w-[280px] mx-auto"
+          >
+            <img
+              src="./img/car4.png"
+              alt="rasm"
+              class="mx-auto mb-4 w-full h-[280px] object-contain"
+            />
+            <div
+              class="absolute top-4 right-4 bg-red-500 text-white text-xs font-semibold px-2 py-1 rounded"
+            >
+              ON SALE
+            </div>
+            <p class="text-xs uppercase font-bold mb-1">APPLE CIDER VINEGAR</p>
+            <p class="text-sm text-red-500 font-bold mb-1">$94.95 NZD</p>
+            <p class="text-xs line-through text-gray-400">$199.75 NZD</p>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto mt-12 text-center">
+          <button
+            class="border border-red-500 text-red-500 px-6 py-2 rounded hover:bg-red-500 hover:text-white transition-colors duration-300"
+          >
+            VIEW ALL PRODUCTS
+          </button>
+        </div>
+      </section>
+
+      <!-- New section-->
+
+      <section class="bg-white py-16 px-4 md:px-16">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <h2 class="text-3xl md:text-4xl font-bold text-black">LATEST NEWS</h2>
+        </div>
+
+        <div
+          class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10"
+        >
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col"
+          >
+            <img
+              src="./img/new1.png"
+              alt="Vitamin Image"
+              class="w-full h-[240px] object-cover"
+            />
+            <div class="p-6 flex flex-col flex-grow">
+              <p class="text-xs text-red-500 font-semibold mb-2">
+                August 26, 2020
+              </p>
+              <h3 class="text-sm font-bold uppercase mb-2">
+                We Donate One Week's Supply
+              </h3>
+              <p class="text-sm text-gray-700 flex-grow">
+                We care about New Zealand children, and we want to support our
+                community by providing our children in need with necessary
+                vitamins to improve...
+              </p>
+              <div class="mt-6">
+                <button
+                  class="bg-red-500 text-white px-5 py-2 rounded hover:bg-red-600 transition"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col"
+          >
+            <img
+              src="./img/new2.png"
+              alt="Vitamin Image"
+              class="w-full h-[240px] object-cover"
+            />
+            <div class="p-6 flex flex-col flex-grow">
+              <p class="text-xs text-red-500 font-semibold mb-2">
+                August 26, 2020
+              </p>
+              <h3 class="text-sm font-bold uppercase mb-2">
+                We Donate One Week's Supply
+              </h3>
+              <p class="text-sm text-gray-700 flex-grow">
+                We care about New Zealand children, and we want to support our
+                community by providing our children in need with necessary
+                vitamins to improve...
+              </p>
+              <div class="mt-6">
+                <button
+                  class="bg-red-500 text-white px-5 py-2 rounded hover:bg-red-600 transition"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white rounded-lg shadow-md overflow-hidden flex flex-col"
+          >
+            <img
+              src="./img/new3.png"
+              alt="Vitamin Image"
+              class="w-full h-[240px] object-cover"
+            />
+            <div class="p-6 flex flex-col flex-grow">
+              <p class="text-xs text-red-500 font-semibold mb-2">
+                August 26, 2020
+              </p>
+              <h3 class="text-sm font-bold uppercase mb-2">
+                We Donate One Week's Supply
+              </h3>
+              <p class="text-sm text-gray-700 flex-grow">
+                We care about New Zealand children, and we want to support our
+                community by providing our children in need with necessary
+                vitamins to improve...
+              </p>
+              <div class="mt-6">
+                <button
+                  class="bg-red-500 text-white px-5 py-2 rounded hover:bg-red-600 transition"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-pink-50 text-gray-800 text-sm">
+      <div
+        class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8"
+      >
+        <div class="text-center md:text-left">
+          <img src="./img/logo.svg" alt="rasm" class="h-6 sm:h-8" />
+          <p class="mt-[20px]">
+            Good health is important, so all of our products<br />
+            have been carefully designed to bring out the<br />
+            best in you.
+          </p>
+        </div>
+
+        <div class="text-center">
+          <h2 class="font-semibold text-base tracking-wide">Keep In Touch</h2>
+          <p class="mt-2">
+            Subscribe to receive new product updates, be the<br />
+            first to know about sales, and more.
+          </p>
+          <form
+            class="mt-4 flex items-center justify-center border-b border-gray-400 max-w-md mx-auto"
+          >
+            <input
+              type="email"
+              placeholder="Enter your email address"
+              class="bg-transparent px-2 py-1 w-full focus:outline-none text-sm"
+            />
+            <button
+              type="submit"
+              class="text-red-500 text-sm font-semibold ml-2"
+            >
+              SUBSCRIBE
+            </button>
+          </form>
+        </div>
+
+        <div class="text-center md:text-right">
+          <h2 class="font-semibold text-base tracking-wide">MORE INFO</h2>
+          <ul class="mt-2 space-y-1">
+            <li><a href="#" class="hover:underline">Shipping & Delivery</a></li>
+            <li><a href="#" class="hover:underline">Refund Policy</a></li>
+            <li><a href="#" class="hover:underline">Partner Program</a></li>
+            <li><a href="#" class="hover:underline">Wholesale Portal</a></li>
+            <li><a href="#" class="hover:underline">You Buy, We Donate</a></li>
+            <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+            <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="border-t border-gray-300" />
+
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex flex-col md:flex-row justify-between items-center text-gray-600 text-xs"
+      >
+        <div class="flex space-x-4 mb-3 md:mb-0">
+          <a href="#"
+            ><img src="./img/fe.svg" alt="Facebook" class="w-4 h-4"
+          /></a>
+          <a href="#"
+            ><img src="./img/tiw.svg" alt="Twitter" class="w-4 h-4"
+          /></a>
+          <a href="#"
+            ><img src="./img/ins.svg" alt="Pinterest" class="w-4 h-4"
+          /></a>
+          <a href="#"
+            ><img src="./img/you.svg" alt="YouTube" class="w-4 h-4"
+          /></a>
+        </div>
+
+        <div class="text-center mb-3 md:mb-0">
+          © 2021, <span class="text-red-500">GOOD4ME.</span> Powered by Shopify
+        </div>
+
+        <div class="flex space-x-1">
+          <img src="./img/ilo.svg" alt="Amex" class="h-6" />
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
